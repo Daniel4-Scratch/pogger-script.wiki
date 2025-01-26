@@ -1,6 +1,6 @@
 Memory in pogger script is basically variables. You can store values in memory and retrieve them later.
 
-## Storing values
+# Storing values
 There are 3 different memory types in pogger script: integers, strings and booleans. They all have their own functions. 
 
 
